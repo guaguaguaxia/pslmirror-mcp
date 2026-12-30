@@ -1,0 +1,45 @@
+{
+  "name": "pslmirror-mcp",
+  "version": "1.0.0",
+  "description": "Official zero-dependency Remote Streamable HTTP & local stdio MCP server for PSLMirror (pslmirror.com) — classic 1-8 PSL bell-curve calibration, 1-10 conversion, facial proportion analysis, portrait optical QA, non-surgical Softmaxx roadmaps, and 7-tool PSL comparison.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://pslmirror.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/guaguaguaxia/pslmirror-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/guaguaguaxia/pslmirror-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "psl-scale",
+    "psl-rating",
+    "facial-harmony",
+    "facial-symmetry",
+    "softmaxx",
+    "portrait-photography",
+    "pslmirror"
+  ],
+  "bin": {
+    "pslmirror-mcp": "./src/stdio.mjs"
+  },
+  "files": [
+    "src/",
+    "server.json",
+    "glama.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "node --check src/catalog.mjs && node --check src/analysis.mjs && node --check src/core.mjs && node --check src/worker.mjs && node --check src/stdio.mjs",
+    "start": "node src/stdio.mjs",
+    "start:stdio": "node src/stdio.mjs",
+    "test": "node --test tests/mcp.test.mjs"
+  }
+}

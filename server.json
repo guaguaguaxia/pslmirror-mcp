@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.pslmirror/psl-rating-lab",
+  "title": "PSLMirror",
+  "description": "1-8 PSL bell-curve converter, facial proportion analyzer, portrait QA audit & Softmaxx planner.",
+  "version": "1.0.0",
+  "websiteUrl": "https://pslmirror.com/",
+  "repository": {
+    "url": "https://github.com/guaguaguaxia/pslmirror-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://pslmirror.com/q7vk0/icon-512.5a4e5972f7.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    },
+    {
+      "src": "https://pslmirror.com/q7vk0/icon.eb38043138.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://pslmirror.com/api/mcp"
+    }
+  ]
+}
